@@ -1,11 +1,13 @@
 # Kiaz — Property Development
 
-A responsive website for a property development company.
+A responsive editorial website for a modern property development company.
 
-## Run locally
+## Preview
+
+Open `index.html` directly in a browser, or serve the folder with:
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Visit `http://localhost:8080`.
+Then visit `http://localhost:8080`.

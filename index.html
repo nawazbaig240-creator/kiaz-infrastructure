@@ -1,65 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111d18" />
   <title>Kiaz — Property Development</title>
-  <meta name="description" content="Thoughtful property development for enduring places.">
+  <meta name="description" content="Considered homes and enduring places by Kiaz Property Development." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="#"><span class="brand-mark">K</span><span>KIAZ</span></a>
-    <nav><a href="#projects">Projects</a><a href="#approach">Approach</a><a href="#story">About</a></nav>
+  <header class="nav" id="nav">
+    <a class="brand" href="#" aria-label="Kiaz home"><span class="brand-mark">K</span><span>KIAZ</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#approach">Approach</a>
+      <a href="#story">About</a>
+    </nav>
     <a class="nav-contact" href="#contact">Get in touch <span>↗</span></a>
+    <button class="menu-button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </header>
 
   <main>
     <section class="hero">
-      <div class="hero-image"></div>
+      <div class="hero-image" role="img" aria-label="Modern residential architecture surrounded by trees"></div>
+      <div class="hero-overlay"></div>
       <div class="hero-content">
-        <p class="eyebrow">PROPERTY DEVELOPMENT · EST. 2018</p>
+        <p class="eyebrow light">PROPERTY DEVELOPMENT · EST. 2018</p>
         <h1>Places to live.<br><em>Designed to last.</em></h1>
         <div class="hero-bottom">
           <p>We create thoughtful residential spaces that enrich their surroundings and the lives of those who call them home.</p>
-          <a class="circle" href="#projects">Explore <b>↓</b></a>
+          <a class="circle-button" href="#projects" aria-label="Explore projects"><span>Explore</span><b>↓</b></a>
         </div>
       </div>
     </section>
 
     <section class="intro" id="story">
       <p class="eyebrow">WHO WE ARE</p>
-      <div class="intro-grid">
+      <div class="intro-copy">
         <h2>Considered development for a <em>changing world.</em></h2>
-        <div><p>Kiaz brings together design, construction and place-making to deliver homes with purpose. Every project begins with listening—to the land, the community and the people who will live there.</p><a class="text-link" href="#approach">Our approach <span>→</span></a></div>
-      </div>
-    </section>
-
-    <section class="projects" id="projects">
-      <div class="section-head"><div><p class="eyebrow">SELECTED WORK</p><h2>Current projects</h2></div><a class="text-link" href="#">View all projects <span>→</span></a></div>
-      <div class="project-grid">
-        <article><a href="#"><div class="project-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Contemporary glass residence"><span>Now selling</span></div><div class="project-meta"><div><p>HAMPSTEAD, LONDON</p><h3>Alder House</h3></div><b>↗</b></div></a></article>
-        <article><a href="#"><div class="project-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85" alt="Modern family home"><span class="dark">In progress</span></div><div class="project-meta"><div><p>RICHMOND, LONDON</p><h3>The Yard</h3></div><b>↗</b></div></a></article>
-      </div>
-    </section>
-
-    <section class="approach" id="approach">
-      <div class="approach-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Carefully designed residential interior"></div>
-      <div class="approach-copy"><p class="eyebrow">HOW WE WORK</p><h2>Built on good foundations.</h2>
-        <div class="principles">
-          <div><span>01</span><section><h3>Listen first</h3><p>We uncover the character of each site and the needs of its community.</p></section></div>
-          <div><span>02</span><section><h3>Design with purpose</h3><p>We balance beauty, utility and longevity in every detail.</p></section></div>
-          <div><span>03</span><section><h3>Build responsibly</h3><p>We work with trusted partners to deliver enduring quality.</p></section></div>
+        <div>
+          <p>Kiaz brings together design, construction and place-making to deliver homes with purpose. Every project begins with listening—to the land, the community and the people who will live there.</p>
+          <a class="text-link" href="#approach">Our approach <span>→</span></a>
         </div>
       </div>
     </section>
 
-    <section class="contact" id="contact"><p class="eyebrow">START A CONVERSATION</p><h2>Let's create something<br><em>that belongs.</em></h2><a href="mailto:hello@kiaz.co.uk">hello@kiaz.co.uk <span>↗</span></a></section>
+    <section class="projects" id="projects">
+      <div class="section-heading">
+        <div><p class="eyebrow">SELECTED WORK</p><h2>Current projects</h2></div>
+        <a class="text-link" href="#">View all projects <span>→</span></a>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-large">
+          <a href="#" aria-label="View Alder House project">
+            <div class="project-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Contemporary concrete and glass residence" /><span class="project-status">Now selling</span></div>
+            <div class="project-meta"><div><p>HAMPSTEAD, LONDON</p><h3>Alder House</h3></div><span class="project-arrow">↗</span></div>
+          </a>
+        </article>
+        <article class="project-card">
+          <a href="#" aria-label="View The Yard project">
+            <div class="project-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=85" alt="Modern landscaped family home" /><span class="project-status muted">In progress</span></div>
+            <div class="project-meta"><div><p>RICHMOND, LONDON</p><h3>The Yard</h3></div><span class="project-arrow">↗</span></div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="approach" id="approach">
+      <div class="approach-image">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Warm, carefully designed residential interior" />
+      </div>
+      <div class="approach-copy">
+        <p class="eyebrow light">HOW WE WORK</p>
+        <h2>Built on good foundations.</h2>
+        <div class="principles">
+          <div class="principle"><span>01</span><div><h3>Listen first</h3><p>We uncover the character of each site and the needs of its community.</p></div></div>
+          <div class="principle"><span>02</span><div><h3>Design with purpose</h3><p>We balance beauty, utility and longevity in every detail.</p></div></div>
+          <div class="principle"><span>03</span><div><h3>Build responsibly</h3><p>We work with trusted partners to deliver enduring quality.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">START A CONVERSATION</p>
+      <h2>Let's create something<br><em>that belongs.</em></h2>
+      <a class="contact-button" href="mailto:hello@kiaz.co.uk">hello@kiaz.co.uk <span>↗</span></a>
+    </section>
   </main>
 
-  <footer><a class="brand" href="#"><span class="brand-mark">K</span><span>KIAZ</span></a><p>© 2026 Kiaz Property Development</p><div><a href="#">Instagram</a><a href="#">LinkedIn</a></div></footer>
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">K</span><span>KIAZ</span></a>
+    <p>© 2026 Kiaz Property Development</p>
+    <div class="socials"><a href="#">Instagram</a><a href="#">LinkedIn</a></div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
